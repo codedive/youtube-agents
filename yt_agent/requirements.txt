@@ -1,0 +1,5 @@
+groq
+gtts
+moviepy==1.0.3
+requests
+pysrt
